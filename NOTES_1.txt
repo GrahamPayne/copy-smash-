@@ -1,0 +1,6 @@
+make the stop and pause buttons black on idel before on press
+
+fix speed WPM "its doesnt seem to get faster after 100 WPM"
+
+after humanize as a button. have it act more human. with pauses and random miss spelling.
+
